@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "79ce93c597b787fb68d87e54df6705bfff2c5fb84bf7e7276b0c88198bc1bbf2",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261120T171500740862_genecalling_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "751b0ab1160b5fbc5b5d274ca297b76851d102fc4ba0efea480f8ad38afc8b51",
+    "prompt_sha256": "775cd97ebc2e9d8bd41255ae48ba6d52ed086701cfc6e2b863059404bf95bc62",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "CadenceCDS"
+}
